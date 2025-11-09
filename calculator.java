@@ -11,6 +11,7 @@ public class Calculator {
         double num2 = scanner.nextDouble();
 
         System.out.println("Choose operation: +, -, *, /");
+        System.out.println("Subtraction improved by DevOps!");
         char operation = scanner.next().charAt(0);
 
         double result;
